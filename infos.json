@@ -1,0 +1,20 @@
+{
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.268",
+  "server": "91.197.6.65:22603",
+  "clean": ["mods"],
+  "dossiers": ["mods", "config", "resourcepacks", "shaderpacks"],
+  "news": "Bienvenue sur ShinobiCraft !\n\n- Choisis ton compte et clique sur Jouer.",
+  "nouvelles": [
+    {
+      "titre": "Un guide pour tes premiers pas",
+      "date": "26 décembre",
+      "texte": "Un parchemin s'ouvre à ton arrivée et t'explique le RP, le chakra et les missions.\n- Tape /tuto pour le relire.\n- La liste des joueurs (Tab) classe tout le monde par village."
+    },
+    {
+      "titre": "Bienvenue sur ShinobiCraft !",
+      "date": "",
+      "texte": "- Choisis ton compte Minecraft ou un pseudo, puis clique sur Jouer.\n- Un problème ? Demande au staff sur le Discord."
+    }
+  ]
+}
