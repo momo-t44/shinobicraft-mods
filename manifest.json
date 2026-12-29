@@ -53,14 +53,14 @@
     {
       "path": "mods/shinobicraft-neoforge-1.21.1-client.jar",
       "url": "mods/shinobicraft-neoforge-1.21.1-client.jar",
-      "sha1": "de22475b1a9fab083e8f14713efa5805539c0b41",
-      "size": 17778406
+      "sha1": "8cc7a7b8c1c8f8344562a65489bd7887c112e993",
+      "size": 17550399
     },
     {
       "path": "mods/shinobipets-neoforge-1.21.1.jar",
       "url": "mods/shinobipets-neoforge-1.21.1.jar",
-      "sha1": "eac475581de19e3692138f8aaa5fac522f7c866c",
-      "size": 10407759
+      "sha1": "8e70701c52bd95910ee774a31258278618a78301",
+      "size": 12496788
     },
     {
       "path": "mods/sodium-neoforge-0.8.14-beta.3+mc1.21.1.jar",
